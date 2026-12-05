@@ -1,0 +1,19 @@
+﻿node_modules/
+dist/
+*.tgz
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+# local diagnostics / self-test leftovers
+selftest.on
+selftest.json
+diag.on
+diagnostics.json
+# local repair backups
+repair-backup/
+# release assets are committed so a download needs no build step / 发布产物随仓库提供，下载即用
+!release/
+!release/*.zip
+!release/*.tgz
+

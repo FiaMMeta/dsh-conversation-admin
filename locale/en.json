@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conversation admin",
+    "description": "Move a conversation into another workspace, and permanently delete conversations you no longer want. Adds “Move to workspace…” and “Delete conversation” to each session row menu.",
+    "detail": "docs/DETAIL.md"
+  }
+}
