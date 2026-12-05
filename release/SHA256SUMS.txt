@@ -1,2 +1,2 @@
-106517e40a9909373c7eb484b1110ef901fbd5c5c11e0ecbdd99746754af17c2  dsh-conversation-admin-1.0.0.tgz
-624fce5a9c8a74bd49b74b34d201348cc9f8b6bd26521d68e749ccbf8a3be8c1  dsh-conversation-admin-1.0.0.zip
+601ac6f07daa109b4a43d6e320aa5610bbac165221bf22ba37e7cca5ab7a42b5  dsh-conversation-admin-1.0.1.tgz
+bd866ad0718f1f5e4e0bb0772597e7944ab06ee8d40c73af8388ecb129fa5f38  dsh-conversation-admin-1.0.1.zip

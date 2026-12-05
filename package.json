@@ -1,6 +1,6 @@
 ﻿{
   "name": "dsh-conversation-admin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Move conversations between workspaces, permanently delete conversations, and keep reusable archives that can be imported again. 在 DSH 中移动对话到其他工作区、永久删除对话，并保存可复用存档以便重新导入。",
   "icon": "./icon.svg",
@@ -60,4 +60,5 @@
     }
   }
 }
+
 
