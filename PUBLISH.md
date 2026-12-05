@@ -1,4 +1,4 @@
-# Publishing / 发布指引
+﻿# Publishing / 发布指引
 
 This machine has **no `git`, no `gh`, and no npm token**, so the upload itself has
 to run once from a machine that has them (or from this one after installing Git
@@ -21,17 +21,17 @@ dist/SHA256SUMS.txt                      # checksums  校验值
 
 ## 1. GitHub
 
-Replace `<you>` with your account first (also in `package.json` →
+The repository metadata already points at `FiaMMeta` (also in `package.json` →
 `repository`/`homepage`/`bugs`).
 
-先把 `<you>` 换成你的账号（`package.json` 里的 `repository`/`homepage`/`bugs` 也要改）。
+仓库元数据已指向 `FiaMMeta`（`package.json` 的 `repository`/`homepage`/`bugs` 已同步）。
 
 ```bash
 cd conversation-admin
 git init -b main
 git add .
 git commit -m "feat: move conversations between workspaces, delete with reusable archives"
-git remote add origin git@github.com:<you>/dsh-conversation-admin.git
+git remote add origin git@github.com:FiaMMeta/dsh-conversation-admin.git
 git push -u origin main
 ```
 
@@ -92,3 +92,5 @@ to confirm the row, icon, and detail page render.
 - [ ] `node --check index.js` and `node --check client.js` pass
 - [ ] Installed and enabled locally, the three entry points work
 - [ ] `dist/*.zip` and `dist/*.tgz` match the committed sources
+
+

@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "dsh-conversation-admin",
   "version": "1.0.0",
   "type": "module",
@@ -14,11 +14,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-name/dsh-conversation-admin.git"
+    "url": "git+https://github.com/FiaMMeta/dsh-conversation-admin.git"
   },
-  "homepage": "https://github.com/your-name/dsh-conversation-admin#readme",
+  "homepage": "https://github.com/FiaMMeta/dsh-conversation-admin#readme",
   "bugs": {
-    "url": "https://github.com/your-name/dsh-conversation-admin/issues"
+    "url": "https://github.com/FiaMMeta/dsh-conversation-admin/issues"
   },
   "license": "MIT",
   "publishConfig": {
@@ -60,3 +60,4 @@
     }
   }
 }
+
