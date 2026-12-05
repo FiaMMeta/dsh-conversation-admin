@@ -1,11 +1,12 @@
 # Conversation admin / 对话管理
 
-Move conversations between workspaces, permanently delete conversations, and keep
-reusable archives that can be imported again later — as a DeepSeek Harness (DSH)
-plugin.
+**中文优先**：本插件给 DeepSeek Harness（DSH）补上三件事——把对话**移动到其他工作区**、
+**永久删除**不想要的对话、以及在删除前把对话存成**可复用存档**（随时从任意工作区导入回来）。
+安装不需要 Git、不需要构建：下载 [`release/dsh-conversation-admin-1.0.0.zip`](release/dsh-conversation-admin-1.0.0.zip)
+解压，然后在 DSH 里「插件 → 添加插件…」选这个文件夹即可。完整中文说明见下方[中文说明](#中文说明)。
 
-在 DeepSeek Harness（DSH）里把对话移动到其他工作区、永久删除对话，并把对话留成可复用
-存档，日后随时导入回来。
+**English**：moves conversations between workspaces, permanently deletes them, and keeps
+reusable archives — installable by unzipping [`release/dsh-conversation-admin-1.0.0.zip`](release/dsh-conversation-admin-1.0.0.zip).
 
 **English** | [中文](#中文说明)
 
@@ -153,3 +154,14 @@ DSH 本身只能**归档**对话：归档后日志仍在、可恢复，但不能
 ### 许可
 
 MIT。
+
+### 其他安装方式
+
+- **直接从 GitHub 安装**（DSH 支持 `github:` 规格）：
+  ```text
+  插件 → 添加插件… → FiaMMeta/dsh-conversation-admin
+  ```
+  或用发行版附件：<https://github.com/FiaMMeta/dsh-conversation-admin/releases/tag/v1.0.0>
+- **从 npm 安装**（发布后）：`dsh-conversation-admin`
+- **GitHub 界面语言**：GitHub 自身的中文界面是账号设置项（Settings → Appearance →
+  Language → 简体中文），本仓库的内容与说明已全部中英双文。
